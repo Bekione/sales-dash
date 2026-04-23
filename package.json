@@ -14,5 +14,8 @@
     "vite": "catalog:",
     "vite-plus": "catalog:"
   },
-  "packageManager": "pnpm@10.33.1"
+  "packageManager": "pnpm@10.33.1",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.104.1"
+  }
 }
